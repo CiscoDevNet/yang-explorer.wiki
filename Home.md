@@ -69,9 +69,7 @@ Unless required by applicable law or agreed to in writing, software distributed 
    http://localhost:8088/static/YangExplorer.html
 ```
 
-## User Guide
-
-##### TBD
+## [User Guide](https://github.com/CiscoDevNet/yang-explorer/wiki/User-Guide)
 
 ## Developers Guide
 
